@@ -1,0 +1,1242 @@
+{
+  "completeLicenseAudit": false,
+  "notice": "License materials with explicit source-provenance gaps; see README and audit report. Not a complete compliance approval.",
+  "files": [
+    {
+      "file": "qt-6.9.1/LGPL-3.0.txt",
+      "url": "https://raw.githubusercontent.com/qt/qtbase/v6.9.1/LICENSES/LGPL-3.0-only.txt",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "file": "qt-6.9.1/GPL-3.0.txt",
+      "url": "https://raw.githubusercontent.com/qt/qtbase/v6.9.1/LICENSES/GPL-3.0-only.txt",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "qt-6.9.1/Qt-GPL-exception-1.0.txt",
+      "url": "https://raw.githubusercontent.com/qt/qtbase/v6.9.1/LICENSES/Qt-GPL-exception-1.0.txt",
+      "bytes": 965,
+      "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+    },
+    {
+      "file": "openssl-3.5.4/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.4/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "file": "openssl-3.0.15/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.0.15/LICENSE.txt",
+      "bytes": 10175,
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "file": "openssl-1.0.2t/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/OpenSSL_1_0_2t/LICENSE",
+      "bytes": 6281,
+      "sha256": "c8f60f4842bbad0353f5d81620e72b168b5638ca3a0a999f5da113b22491612e"
+    },
+    {
+      "file": "icu-74.2/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/unicode-org/icu/release-74-2/LICENSE",
+      "bytes": 25185,
+      "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee"
+    },
+    {
+      "file": "freetype-2.12.1/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/freetype/freetype/VER-2-12-1/LICENSE.TXT",
+      "bytes": 1870,
+      "sha256": "c85e842b7ff04d95dab7d68e812773de0f8b67940e5449d35b42c66eb0f619fe"
+    },
+    {
+      "file": "freetype-2.12.1/FTL.txt",
+      "url": "https://raw.githubusercontent.com/freetype/freetype/VER-2-12-1/docs/FTL.TXT",
+      "bytes": 6743,
+      "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+    },
+    {
+      "file": "freetype-2.12.1/GPLv2.txt",
+      "url": "https://raw.githubusercontent.com/freetype/freetype/VER-2-12-1/docs/GPLv2.TXT",
+      "bytes": 17994,
+      "sha256": "c4120c6752c910c299e3bd9cb3a46ff262c268303ca2069b61f92f10a5656c18"
+    },
+    {
+      "file": "libjpeg-turbo-3.0.1/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/3.0.1/LICENSE.md",
+      "bytes": 5213,
+      "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+    },
+    {
+      "file": "libjpeg-turbo-3.0.1/README.ijg",
+      "url": "https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/3.0.1/README.ijg",
+      "bytes": 12739,
+      "sha256": "5c1f9094835d21f66ee0e9ce81c57264d2dd50801b19832d6723dc8cdbda080e"
+    },
+    {
+      "file": "xz-5.4.4/COPYING.txt",
+      "url": "https://raw.githubusercontent.com/tukaani-project/xz/v5.4.4/COPYING",
+      "bytes": 3330,
+      "sha256": "72d7ef9c98be319fd34ce88b45203b36d5936f9c49e82bf3198ffee5e0c7d87e"
+    },
+    {
+      "file": "libtiff-4.6.0/LICENSE.md",
+      "url": "https://gitlab.com/libtiff/libtiff/-/raw/v4.6.0/LICENSE.md",
+      "bytes": 1164,
+      "sha256": "0780558a8bfba0af1160ec1ff11ade4f41c0d7deafd6ecfc796b492a788e380d"
+    },
+    {
+      "file": "zlib-1.2.11/README.txt",
+      "url": "https://raw.githubusercontent.com/madler/zlib/v1.2.11/README",
+      "bytes": 5187,
+      "sha256": "7960b6b1cc63e619abb77acaea5427159605afee8c8b362664f4effc7d7f7d15"
+    },
+    {
+      "file": "zlib-1.3/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/madler/zlib/v1.3/LICENSE",
+      "bytes": 1002,
+      "sha256": "845efc77857d485d91fb3e0b884aaa929368c717ae8186b66fe1ed2495753243"
+    },
+    {
+      "file": "zstd-1.5.7/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/facebook/zstd/v1.5.7/LICENSE",
+      "bytes": 1549,
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+    },
+    {
+      "file": "quazip/LGPL-2.1.txt",
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+    },
+    {
+      "file": "harfbuzz-11.3.3/COPYING.txt",
+      "url": "https://raw.githubusercontent.com/harfbuzz/harfbuzz/11.3.3/COPYING",
+      "bytes": 1971,
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "file": "libpng-1.6.39/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/pnggroup/libpng/v1.6.39/LICENSE",
+      "bytes": 5345,
+      "sha256": "dfe5a536b0e5a531f844fb9c101a3089aca60772a503893b8e15f9457e369960"
+    },
+    {
+      "file": "openjpeg-2.5.0/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/uclouvain/openjpeg/v2.5.0/LICENSE",
+      "bytes": 2112,
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "file": "bzip2-1.0.8/LICENSE.txt",
+      "url": "https://sourceware.org/git/?p=bzip2.git;a=blob_plain;f=LICENSE;hb=bzip2-1.0.8",
+      "bytes": 1896,
+      "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3"
+    },
+    {
+      "file": "pcre2-10.46/LICENCE.md",
+      "url": "https://raw.githubusercontent.com/PCRE2Project/pcre2/pcre2-10.46/LICENCE.md",
+      "bytes": 3867,
+      "sha256": "9cf7ac6976099a1d856826d3ef1b093bd6b84489dc6100628ac79e740cf9885a"
+    },
+    {
+      "file": "poppler-23.01.0/COPYING.txt",
+      "source": "OpenBoard-ThirdParty poppler/share/poppler/copyright",
+      "sha256": "9f2e250993c6206fac643824e05e5a0d7d3e0895d9e09a5ce4b12bc2610afc11",
+      "bytes": 18326
+    },
+    {
+      "file": "quazip/quazip.h-notice.txt",
+      "source": "OpenBoard-ThirdParty quazip/quazip/quazip.h first comment, verbatim",
+      "sha256": "267ae44044b43192965686788a4b59a37f9c9bb3fa3ded880f45f54b46419a5d",
+      "bytes": 866
+    },
+    {
+      "file": "quazip/unzip.h-notice.txt",
+      "source": "OpenBoard-ThirdParty quazip/quazip/unzip.h first comment, verbatim",
+      "sha256": "1407cdaf27559ee82ae64a397395382e8bc8a295b44212bb73266677b6bf6321",
+      "bytes": 2005
+    },
+    {
+      "file": "quazip/zip.h-notice.txt",
+      "source": "OpenBoard-ThirdParty quazip/quazip/zip.h first comment, verbatim",
+      "sha256": "596ef086be3df6d07898b1d628b53146749873352a088c3566123e41b5cd4b19",
+      "bytes": 1872
+    },
+    {
+      "file": "quazip/ioapi.h-notice.txt",
+      "source": "OpenBoard-ThirdParty quazip/quazip/ioapi.h first comment, verbatim",
+      "sha256": "8b5d5fe20455e749992bc4380da9216dd2cffc35c1eae1e07a9875bedd74c897",
+      "bytes": 977
+    },
+    {
+      "file": "brotli-1.1.0/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/google/brotli/v1.1.0/LICENSE",
+      "bytes": 1084,
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+    },
+    {
+      "file": "openssl-1.0.2/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/OpenSSL_1_0_2/LICENSE",
+      "bytes": 6279,
+      "sha256": "257fe1b542f846557d0fc938f4206d6c9a6334e2b571fa020e51f96377537120"
+    },
+    {
+      "file": "double-conversion-reference/LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/google/double-conversion/v3.3.1/LICENSE",
+      "bytes": 1527,
+      "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+    },
+    {
+      "file": "qt-source-reference/catalog.json",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 238173,
+      "sha256": "80384acc90f6ffbbe5b0df9e1d3f73fe1aa7a6e99d47e609fefb01afaa02dd29"
+    },
+    {
+      "file": "qt-source-reference/texts/AFL-2.1.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 8948,
+      "sha256": "93bb4f7417aa775bab9026cc3d0af28aeb64451fc5a8ec651876785edd8eaf9b"
+    },
+    {
+      "file": "qt-source-reference/texts/Apache-2.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "file": "qt-source-reference/texts/blessing.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 244,
+      "sha256": "592db1199aab67aafe4515db9808b420db122083807c5329b2f061951e79acbe"
+    },
+    {
+      "file": "qt-source-reference/texts/BSD-2-Clause.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1267,
+      "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df"
+    },
+    {
+      "file": "qt-source-reference/texts/BSD-3-Clause.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1460,
+      "sha256": "5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d"
+    },
+    {
+      "file": "qt-source-reference/texts/BSD-4-Clause.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1618,
+      "sha256": "c80d927f03db7212ba43a869a383e249c19b40859ff0d9e2e2f968e4fdcf005f"
+    },
+    {
+      "file": "qt-source-reference/texts/BSL-1.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1338,
+      "sha256": "84c6ef3ea9e3254a54d0acf5d3e0c61ae011b8fef7dd6940591cf060e6380a8f"
+    },
+    {
+      "file": "qt-source-reference/texts/CC0-1.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "file": "qt-source-reference/texts/FTL.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 5979,
+      "sha256": "ced6622122ce451cb1ea0c3c3f507a640e2a44c075c04900ddd9fae8acb5369f"
+    },
+    {
+      "file": "qt-source-reference/texts/GPL-2.0-only.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    {
+      "file": "qt-source-reference/texts/GPL-2.0-or-later.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    {
+      "file": "qt-source-reference/texts/GPL-3.0-only.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 34674,
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+    },
+    {
+      "file": "qt-source-reference/texts/HPND-sell-variant.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1102,
+      "sha256": "235abc578371bf9861e3d6eee0a9ad16228f9be18408e17fc569c6a98ba69d5f"
+    },
+    {
+      "file": "qt-source-reference/texts/HPND.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1187,
+      "sha256": "4d9ae4a36816338dfa153d1d6f92645c45f25eaa46908d3096922e2431fb571e"
+    },
+    {
+      "file": "qt-source-reference/texts/IJG.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 4244,
+      "sha256": "7658542977bfdced9e1059a6c934ce4281de76d103b831007b825917dc62511a"
+    },
+    {
+      "file": "qt-source-reference/texts/Imlib2.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2002,
+      "sha256": "19d21c4402df7020d631511274d991393267fd56b59aa014c0be90becd7631e4"
+    },
+    {
+      "file": "qt-source-reference/texts/LGPL-3.0-only.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 42098,
+      "sha256": "996af0513df21f7496288951c41428a03c174e9e4a9d63665c57d670f845ccb1"
+    },
+    {
+      "file": "qt-source-reference/texts/libpng-2.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1551,
+      "sha256": "f207d0f7375b977f76ce2437962c1c12a646f15cda3df48d5472ac95eb68e8ff"
+    },
+    {
+      "file": "qt-source-reference/texts/Libpng.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 4218,
+      "sha256": "7667a8c88c7a63690244988d626bcddd27ed895526e2c3ab1a9adb463a5fa287"
+    },
+    {
+      "file": "qt-source-reference/texts/libtiff.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1139,
+      "sha256": "a6ecaa20c8c1b7a8215ed05e5f58764f821596e36d31acc05282c6154cf0dc44"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1852,
+      "sha256": "0526625fcc746a42d3f19a0ab357d3dc8479fdbe3bfd168825498f50215c7a63"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-ICC-License.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 463,
+      "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-Lcs-Telegraphics.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 139,
+      "sha256": "c10225ebbd5191bfdd761b0d7752c785f2453ab665d6c454473fb12d254668aa"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-Qt-Commercial.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 462,
+      "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-absl.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11361,
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-FreeType.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 6743,
+      "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-GN.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1559,
+      "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-harfbuzz-ng.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1971,
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-icu.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 25185,
+      "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-Internal-Components.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1536,
+      "sha256": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-libjpeg-turbo.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 5213,
+      "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-libpng.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 5345,
+      "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-nasm.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1521,
+      "sha256": "1563996c52e220e15ef2418e67d39488255aa8c28c89e617074d3afe3ee329e0"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-PDFium.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 12896,
+      "sha256": "1fe9dea718fbd75cf149adaf4d8a22a4335604d964ddb76d1b45383dec8668c9"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-Pdf-zlib.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 910,
+      "sha256": "e1cfcc55c325b3f78cf55df9664abaa066e2271dffe8213347d9fccdfbac8f2c"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine--puppeteer-replay.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine--vscode-web-custom-data.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-1--filter.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1565,
+      "sha256": "8bed129a6a15e631c93a624985e631eb62a55f7e072b78f4e1c3dde7c745283d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-absl.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11361,
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-acorn.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1099,
+      "sha256": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Almost-Native-Graphics-Layer-Engine.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1643,
+      "sha256": "bf4da21bd20bcfb5b60b7ecc67fa864a79be049e21d6178076887f178dd6c71a"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-axe-core.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 15921,
+      "sha256": "af175b9d96ee93c21a036152e1b905b0b95304d4ae8c2c921c7609100ba8df7e"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-BoringSSL.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 12529,
+      "sha256": "a78d37138db9a43843736b2973284b61af19cd5384cf3c752e922171b0d4fc56"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Brotli.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1084,
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-ced.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-chromium-bidi.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11356,
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-CityHash.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1110,
+      "sha256": "3ed00dd93c75655599456c83cba2f69c6824fd53f24fc24206ba27b65057709d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-cld-3.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11392,
+      "sha256": "c2d13ec3b431617beb314705c0f42d17ca579eed00032ed8a13dbcd23fc9bdd5"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-CodeMirror.next.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1112,
+      "sha256": "aa8f65819a471c1a25fb3c0816c5a75e45f009b7899d292ee3cc70d9dbdd8f7e"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-CodeMirror.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1107,
+      "sha256": "a3f2fe2ac6b471aa80c737c5d283dd049bdc903a73835ee6d4d2cac02fdd53bf"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-cpuinfo.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1424,
+      "sha256": "8e7e60636c3aa0cb03571a1a841ce5697f9551ff92b3c426c2561613d15ade70"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-crashpad.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-crc32c.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1460,
+      "sha256": "a1f30b77c01e0995fa32a00119e00749e8731ee8a3c4c3549bce74083c72b0b6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-csp-evaluator.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-d3.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 731,
+      "sha256": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-dav1d.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1312,
+      "sha256": "2da4494d2a8b5c742afbb905b10621e40129284c977ac138e3081ed0d9d83aed"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-dawn.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1561,
+      "sha256": "e2908f7576fb12be5bdb8480cddb0be62badb498cadb821d043aeaf01b0b0899"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Devtools-Frontend.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1559,
+      "sha256": "7a209dd1b94cabdb5ea9c6f9164b9546ffa5daaa671e7767d49510db055f5c51"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-diff-match-patch.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-distributed-point-functions.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-double-conversion.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1527,
+      "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-emoji-segmenter.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-expat.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1144,
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-fast-float.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1079,
+      "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-ffmpeg.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 36549,
+      "sha256": "bfa2e9c6af64f193c82dad43b2af64765d4c4b2386d3af810b517082bc206b7f"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-fft4g.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 272,
+      "sha256": "25b7731b70c77ecd5f3bb19303fbaa99be18860f81d44f71da670fdcd04829db"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-fiat-crypto.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1161,
+      "sha256": "43e358d7b6eb109d0f51f7b3a090fd82607965767c25fadee39e922475de2061"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-flac.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1509,
+      "sha256": "6e58d3036f05e2a0d58af854c12a505ddbe75011d71a598a2170987f3b15408d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-flatbuffers.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11342,
+      "sha256": "7ec9661a8afafab1eee3523d6f1a193eff76314a5ab10b4ce96aefd87621b0c3"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-fp16.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1158,
+      "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-FreeType.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 6743,
+      "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-getopt.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 203,
+      "sha256": "f40ee07401827b6ac9cf0aee1aaffb00e42a3f2c729f9c83f96a3daafef5d944"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-GN.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1559,
+      "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-google-jstemplate.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-harfbuzz-ng.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1971,
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-highway.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11356,
+      "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-hunspell.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 25755,
+      "sha256": "53692a2ed6c6a2c6ec9b32dd0b820dfae91e0a1fcdf625ca9ed0bdf8705fcc4f"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-i18n.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11342,
+      "sha256": "7ec9661a8afafab1eee3523d6f1a193eff76314a5ab10b4ce96aefd87621b0c3"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-IAccessible2.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2377,
+      "sha256": "610809f1586ee4d22468f1e97c256153cea8be7a662193db70d6ca424e0f17c8"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-ICU.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 25185,
+      "sha256": "17510cf7a58b4879b887ec05a45d72cf1b73544dd9ec7e72f20110ed104229ee"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-inspector-protocol.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1559,
+      "sha256": "b9be92f13356083392d97da13cab8ae543c7911f44eff5289b693da8b17b9e08"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Internal-Components.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1536,
+      "sha256": "368cca1106be99d39ecd32a38d8305585d802a475effb66380b91ffc9bcf709b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-intl-messageformat.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1560,
+      "sha256": "0212e9ffd60f4c2e05426ac172b91266256b9ff4c0f0156e85b761a1d6f5e17f"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-ipcz.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1536,
+      "sha256": "8938c6deca58d85570c8887b6abf2c415e444299b7ec8752fcdb4e40935d8794"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-ISimpleDOM.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1699,
+      "sha256": "7a92c5e7a83b5ddcc693bb84ea8bdb842308509c1758cffdfe24717609154c75"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-jsoncpp.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2665,
+      "sha256": "76c45ece83a26117f86f4e349e7df118708e061e87225328fb478ce1e8b3eb86"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-leveldb.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1484,
+      "sha256": "ccc19f1da0798ed666609b65a5b44dd8b3abe6fc08b9c0592eb76e82e174db19"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libaddressinput.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libaom.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1316,
+      "sha256": "4764a286d8b2faeaf42f4418e7d7a28d58fc8fd4d00a3d0a7f44b0a4099de7f2"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libavif.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2470,
+      "sha256": "0b711483921350723ddef8dd3e52b10eb79e4877817a2ccf9a48dd2deb7947aa"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libavifinfo.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1315,
+      "sha256": "5d40dcb72f934c3d08e10ddb8ba4844de17bf6f9aabc1a382aacf8a8bf4567f8"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libgav1.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libjpeg-turbo.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 5213,
+      "sha256": "60c756742db3ad1913304e8b13f0e86e22e51adb50cc0b3333c163f7e45ceec1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libpng.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 5345,
+      "sha256": "bf5e22b9dce8464064ae17a48ea1133c3369ac9e1d80ef9e320e5219aa14ea9b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libsrtp.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1614,
+      "sha256": "8e19d42a1eec9561f3f347253ddf2e385c55f392f025bb0fd41b88dbf38db5ae"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-liburlpattern.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1139,
+      "sha256": "6d7cc46ab05b4712dd73ea17df4bb808cd104836706dbe10bd007a556ce66130"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libvpx.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1537,
+      "sha256": "8267348d5af1262c11d1a08de2f5afc77457755f1ac658627dd9acf71011d615"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libwebm.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1496,
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libwebp.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2932,
+      "sha256": "6de6fe48ff7b249a51ec5522d1af618dd50effc6f030fd24e17878566ad2ca5d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libxml.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1273,
+      "sha256": "c99aae1afe013e50b8b3701e089222b351258043c3025b64053a233fd25b4be7"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libxslt.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2968,
+      "sha256": "7e48e290b6bfccc2ec1b297023a1d77f2fd87417f71fbb9f50aabef40a851819"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-libyuv.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1506,
+      "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-lighthouse.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11342,
+      "sha256": "7ec9661a8afafab1eee3523d6f1a193eff76314a5ab10b4ce96aefd87621b0c3"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-lit.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1517,
+      "sha256": "45d31799d0db956cc3eb5469346abbd9b7025babc5ff29fab10d7095da992ef1"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-marked.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2618,
+      "sha256": "91968bf678e8c3d94ebf8596e98ca9cb5fca1c6555b53f721a940cb50f1b3d66"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-material-color-utilities.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-mesa-headers.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2897,
+      "sha256": "536284e40c611f371f6ce5d74efac37a20d993cd3af96259b9b9e20b1669ff1e"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-metrics-proto.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1537,
+      "sha256": "9f9a3a4b074f0fcf4879a5b48eb268a17a65a54dc7f943ba40c755378cbe200d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-mitt.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1069,
+      "sha256": "1cab22f196264195a4caec8ca5630170fdde76ee8f43346e47021d087332d3b0"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-nasm.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1521,
+      "sha256": "1563996c52e220e15ef2418e67d39488255aa8c28c89e617074d3afe3ee329e0"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-opus.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1928,
+      "sha256": "8338ce8d922bb4416ce3dd1e5680173332435e3f0755007ac7801ccd674fe682"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-OTS--OpenType-Sanitizer-.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1485,
+      "sha256": "0d74de3c3cd3196a9ed1bc612cfd5f81d7509d66c4be34a50f99d61bd1ad00d4"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-PDFium.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 12896,
+      "sha256": "1fe9dea718fbd75cf149adaf4d8a22a4335604d964ddb76d1b45383dec8668c9"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Perfetto.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 12787,
+      "sha256": "73f3b0eee3d8d064888f928c52211f33bdcc9145925a9e1340d07cd78ed62351"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-PFFFT.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1919,
+      "sha256": "a46200592eb193853527250da098e6bb0c75424e7a2c7db8da526c4f301c3d88"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-polymer.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1562,
+      "sha256": "24699c6858472311aa9acc6c2b7112ff9de6e7792569158ba9e439deb0529ef6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-protobuf-javascript.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1519,
+      "sha256": "103441a2584cb720426c60320bcba53807024aab3080b00e0da841c305757a34"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-protobuf.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1732,
+      "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-PSM--Private-Set-Membership--client-side.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 552,
+      "sha256": "432959ed8cca3b44d8dd8dda9c8bf84ef982aa0cfdf9782ad9cdedc4e1146f8b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Puppeteer-Core.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11344,
+      "sha256": "a27ca07269b3518550b2e83aed13eadd7d14d924b5864e14889b40cf227530ca"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-QUICHE.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1559,
+      "sha256": "845022e0c1db1abb41a6ba4cd3c4b674ec290f3359d9d3c78ae558d4c0ed9308"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-rapidhash.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1704,
+      "sha256": "b8e376aed40d481f1a001c20883918c18dae72ba307c8abe4188189deca52316"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-re2.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1558,
+      "sha256": "6040cda75d90b1738292a631d89934c411ef7ffd543c4d6a1b7edfc8edf29449"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-rnnoise.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1581,
+      "sha256": "e2f59ff41d9d03adc3dcf3deff170f8c8cf4a6eb4a9b174762a7656d23200ffa"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-selenium-atoms.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11364,
+      "sha256": "568a3599346856120dede4ccbc2864436f3d0a998b2155fe6eac80a51c4b0181"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-sigslot.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 262,
+      "sha256": "905bc5ab1c66eea2669aee6cb5185488508264df6492f71ae1a6595180ff8c2b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Simple-Homomorphic-Encryption-Library-with-Lattices.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11341,
+      "sha256": "bcf29b4fd3ec2cb5f9d40a0866da446f6da62170d2ccedf4aeca9cf9406dd20c"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Sizzle.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1072,
+      "sha256": "7a1cdaeb0f54a963261d6856842249ef7fd52d49162c2996f9cef20eb7f40cfa"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-snappy.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2645,
+      "sha256": "55172044f7e241207117448a4d9d6ba1d0925c8ad66b5d4c08c70adfa9cc3de6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-spirv-headers.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-SPIRV-Tools.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-sql-sqrt-floor.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 915,
+      "sha256": "41d791701e3e1c1073470403de7e342442d1e6a2af72681023b13a2f45f2125c"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-sqlite.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 254,
+      "sha256": "06545a6ec25fbbff6c62f205f94a35be49e38f33bea827a8cfb07d7b82e4b083"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-stringencoders.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1721,
+      "sha256": "d47e8390fb0d7ad4a18f26aedd6283c7ab6b5b4fabab536ccb4db7f9f6d90c08"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-SuperFastHash.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1527,
+      "sha256": "90b2201c340cee36b40a443f949d9eb416f0a0d204c32d350aff87fedeb67ae8"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-third-party-web.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1079,
+      "sha256": "e1f2a92813d0a7160c8bb0e27da66ec2f6599f2832ae5b4d9f95c108e60af5e6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-uri-template.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-V8-fork-of-fdlibm.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 250,
+      "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-volk.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1066,
+      "sha256": "336f505f8d5aa73ea40b4d798dde86953e9c1f6525757f1d7f18120fea09bb1d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Vulkan-Loader.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11661,
+      "sha256": "43c0a37e6a0fa7ff3c843b3ec5a4fac84b712558ddac103fbd4c1649662a9ece"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Vulkan-Tools.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Vulkan-Utility-Libraries.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 304,
+      "sha256": "69760673abf91cfd0280ae73739a29c078f493804d9016a122b3b189b48ad6e6"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Vulkan-Validation-Layers.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 12983,
+      "sha256": "ac7f9f4384d1cec4c318493e0614a68871a74a4ae6c1f592022b0b8b86690c71"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Vulkan.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-VulkanMemoryAllocator.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1099,
+      "sha256": "cdb520614db3ec62e667ece01e64e6afa21948fa51e85e748b1494597a7be907"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-wasmparser.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Web-Vitals.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11342,
+      "sha256": "bfdeded4040e05da31ca9b6239dc83bd23fa26ac8db87342a7ca4363f68916ff"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-WebKit.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 51483,
+      "sha256": "a661d10f8f194b1963a75bb4d308f17b078cc064624313a556902d89705f6876"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-WebRTC.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1511,
+      "sha256": "ab00a482b6a3902e40211b43c5d0441962ea99b6cc7c25c0f243fa270b78d482"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-wgxpath.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1109,
+      "sha256": "580b8af1dced4e95e1d8ffbc8182d4cb4e67724f9450df2503a692b79773d00b"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Windows-Template-Library--WTL-.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 2619,
+      "sha256": "d7f63d38bf8e5cafe3ea7fad53444e307b585c9e2bc5240acfdfdd4c82a1e02d"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Windows-webauthn.h.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1162,
+      "sha256": "27ebda9d51f0a56b7e281ccd8230a27236dcb51c05f64b07869ecf6e965d68b0"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-woff2.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1071,
+      "sha256": "d42a3e363d99da22b860ab760faa37dfa9781d74c9f3ed634d05109081616513"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-Wuffs.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-zlib.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 910,
+      "sha256": "e1cfcc55c325b3f78cf55df9664abaa066e2271dffe8213347d9fccdfbac8f2c"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-zod.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1062,
+      "sha256": "c79b2226cfe03063cf5ac0d359f5736a0c713763d1de40853fac6b796a7e07a9"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-QtWebEngine-Chromium-WebEngine-zstd.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1549,
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-SHA1-Public-Domain.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 144,
+      "sha256": "65d86b8ec6b1cd8b8f6e64fd8710274ba00d6a3c520e00dfdcd1c3d2071f3305"
+    },
+    {
+      "file": "qt-source-reference/texts/LicenseRef-Tango-Icons-Public-Domain.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 75,
+      "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+    },
+    {
+      "file": "qt-source-reference/texts/Linux-syscall-note.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 638,
+      "sha256": "5bcef4fedbfc08776630e65d5d0d074dd31208037eddb167ca46a9ec4f737764"
+    },
+    {
+      "file": "qt-source-reference/texts/MIT-open-group.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1136,
+      "sha256": "d5942d51b7e079b0eab4d6f9e06f1b8625f918b8802117a9c3127c004c5df9b6"
+    },
+    {
+      "file": "qt-source-reference/texts/MIT.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    {
+      "file": "qt-source-reference/texts/MPL-2.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    },
+    {
+      "file": "qt-source-reference/texts/Qt-GPL-exception-1.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 964,
+      "sha256": "fad799fdc248a52b9c0fa17823b6d4bc9907a19d6e8c78b8a071c9b551ea9c60"
+    },
+    {
+      "file": "qt-source-reference/texts/Unicode-3.0.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1995,
+      "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1"
+    },
+    {
+      "file": "qt-source-reference/texts/X11.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 1338,
+      "sha256": "e1963c9958b93bc2578b34f8ae22cfe205e8c0e7d5be7235cfdbdefbf92a5423"
+    },
+    {
+      "file": "qt-source-reference/texts/Zlib.txt",
+      "source": "Qt 6.9.1 SDK reference catalog; see qt-source-reference/catalog.json",
+      "bytes": 838,
+      "sha256": "bfb1112d49db5b1daecdfef24bd7e2f3ea0bafb33aa67aa0ab51e2bf8407c03d"
+    },
+    {
+      "file": "microsoft/vc-runtime.docx",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/09/Visual-C-Runtime-2015-2022-License-1.docx",
+      "source": "Original DOCX",
+      "sha256": "f1e3d56ceb2ad68aae0711b910375009e651ac5530fa0760f0dea6e81e54fae1",
+      "bytes": 39644
+    },
+    {
+      "file": "microsoft/vc-runtime.docx.txt",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/09/Visual-C-Runtime-2015-2022-License-1.docx",
+      "source": "Paragraph text extracted from original DOCX; original retained",
+      "sha256": "2dd434a15fb5f9d28c33211a5af471eb719acba5db65e5103e0db95e7869a2fb",
+      "bytes": 6624
+    },
+    {
+      "file": "microsoft/build-tools.docx",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2024/03/Visual-Studio-2022-Diagnostic-Build-Tools-Agent-License_Update-March-2024_EN.docx",
+      "source": "Original DOCX",
+      "sha256": "2f66b86a00e8d9833789897ce23d05a4a2dbea370cf39c8c1098dbc17d0e7bdc",
+      "bytes": 34395
+    },
+    {
+      "file": "microsoft/build-tools.docx.txt",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2024/03/Visual-Studio-2022-Diagnostic-Build-Tools-Agent-License_Update-March-2024_EN.docx",
+      "source": "Paragraph text extracted from original DOCX; original retained",
+      "sha256": "c577c6137db9df991585f4988c019761b8dd59578870925b401327ffa3a285aa",
+      "bytes": 11288
+    },
+    {
+      "file": "microsoft/community.docx",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+      "bytes": 62859,
+      "sha256": "41a207b10c8ab91d0d2f10a854715f73dca54509581692d2fe179aa3ffcb8540",
+      "note": "Original DOCX"
+    },
+    {
+      "file": "microsoft/community.txt",
+      "url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/11/Visual-Studio-2022-Community-License-EN.docx",
+      "bytes": 19041,
+      "sha256": "c35a5f57409a9d85d501cc4a98a6d3e7541c0c321ecf91e6484050656d895ea9",
+      "note": "Paragraph extraction for reading; original DOCX authoritative"
+    }
+  ]
+}

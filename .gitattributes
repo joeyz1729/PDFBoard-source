@@ -1,0 +1,2 @@
+# Preserve downloaded notice bytes: sources.json hashes the original files.
+resources/runtime-licenses/** -text

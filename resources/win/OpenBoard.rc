@@ -1,0 +1,56 @@
+#include <winver.h>
+#include "../../src/core/UBPDFBoardVersion.h"
+
+/* Application Icon */
+
+IDI_ICON1               ICON    DISCARDABLE     "PDFBoard.ico"
+IDI_ICON2               ICON    DISCARDABLE     "PDFBoard.ico"
+
+/* Version Info */
+
+VS_VERSION_INFO VERSIONINFO
+
+FILEVERSION    	PDFBOARD_VERSION_RC
+
+PRODUCTVERSION 	PDFBOARD_VERSION_RC
+
+FILEFLAGSMASK  	VS_FFI_FILEFLAGSMASK
+
+#ifdef PRE_RELEASE
+FILEFLAGS       VS_FF_PRERELEASE
+#endif
+
+FILEOS         	VOS__WINDOWS32
+
+FILETYPE       	VFT_APP
+
+BEGIN
+
+    BLOCK "StringFileInfo"
+
+    BEGIN
+
+        BLOCK "040904E4" /* U.S. English, code page 1252 */
+
+        BEGIN
+
+            VALUE "CompanyName",      "Open Education Foudation\000"
+
+            VALUE "FileDescription",  "PDFBoard\000"
+
+            VALUE "FileVersion",      PDFBOARD_VERSION
+
+            VALUE "LegalCopyright",   "(c) Open Education Foundation 2013. All rights reserved\000"
+
+            VALUE "OriginalFilename", "PDFBoard.exe\000"
+
+            VALUE "ProductName",      "PDFBoard\000"
+
+            VALUE "ProductVersion",   PDFBOARD_VERSION
+
+        END
+
+    END
+
+END
+

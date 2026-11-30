@@ -1,0 +1,27 @@
+{
+  "Project": "notofonts/noto-cjk",
+  "Commit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+  "License": "OFL-1.1",
+  "Modified": true,
+  "Modification": "fontTools 4.60.1 static weight 400 instance; renamed PDFBoardCJK family; no subsetting",
+  "Fonts": [
+    {
+      "File": "PDFBoardCJKSans.ttf",
+      "SHA256": "737492910A32D8610787D2DACE8DB772B67B7725400885C94EC2212EC1C8AAA0",
+      "Bytes": 10596312,
+      "SourceFile": "NotoSansSC-VF.ttf",
+      "SourceSHA256": "d68bafcb48a2707749396aa12bbbd833cb70401f3a9a689fd2902c7e0d295964",
+      "Glyphs": 30890,
+      "Weight": 400
+    },
+    {
+      "File": "PDFBoardCJKSerif.ttf",
+      "SHA256": "FAAE20EC931AC157C9CF870AC0B3FA0DCAEC1A06DE436BB1EBE19E17DD98A3DA",
+      "Bytes": 14851740,
+      "SourceFile": "NotoSerifSC-VF.ttf",
+      "SourceSHA256": "5326cfb097e3ab26fcb39329752b5c0a439bf8d5c4649520e4b492939c352a09",
+      "Glyphs": 30928,
+      "Weight": 400
+    }
+  ]
+}

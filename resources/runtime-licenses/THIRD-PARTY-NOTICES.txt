@@ -1,0 +1,29 @@
+PDFBoard 第三方组件与版权说明
+
+PDFBoard 基于 OpenBoard，项目的 GPLv3 与 OpenSSL 链接例外见根目录
+LICENSE 和 COPYRIGHT。PDFBoard 不是 OpenBoard 官方发行版。
+
+随包资料位于 licenses/runtime/，各文件保留其原始许可选项；不能将本说明
+理解为第三方组件统一使用 PDFBoard 的许可证。微软运行库不按 GPL 重新授权。
+
+Qt 6.9.1 / QtWebEngine：qt-6.9.1/、qt-source-reference/。
+Qt来源参考目录包含Chromium版权文本，但不冒充本包原始构建清单。
+Poppler 23.01.0：poppler-23.01.0/。其编码数据另见resources/poppler-data/。
+QuaZip / minizip：quazip/。它们静态链接在程序内。
+OpenSSL：openssl-3.5.4/、openssl-3.0.15/、openssl-1.0.2t/、openssl-1.0.2/。
+Brotli 1.1.0、bzip2 1.0.8、ICU 74.2、FreeType 2.12.1、libjpeg-turbo 3.0.1、
+XZ 5.4.4、libtiff 4.6.0、zlib 1.2.11/1.3、zstd 1.5.7、HarfBuzz 11.3.3、
+libpng 1.6.39、OpenJPEG 2.5.0、PCRE2 10.46：见同名版本目录。
+double-conversion：精确构建版本尚待确认，原文参考见double-conversion-reference/。
+微软VC++：microsoft/保留原始许可及阅读用文本；Microsoft.VC143.CRT与
+Support/vc_redist.x64.exe为未修改的微软文件，适用微软条款。
+
+This software is based in part on the work of the Independent JPEG Group.
+
+字体版权：fonts/COPYRIGHT；GPLv2全文同时见licenses/runtime/qt-source-reference/texts/GPL-2.0-only.txt。
+图标来源：licenses/tabler-icons/。
+随包网页脚本：原文件中的版权注释、各组件LICENSE及bundled-script-notices.json。
+MIT、BSD、Apache等标准文本也收录在qt-source-reference/texts/，不是修改原许可。
+
+来源与哈希见sources.json。候选材料状态见STATUS.json；其未完成项尚未被
+本轮资料收集消除。对应源码说明见根目录SOURCE-REFERENCES.md。

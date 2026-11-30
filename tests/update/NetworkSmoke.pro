@@ -1,0 +1,10 @@
+QT = core network
+CONFIG += console c++17 release
+CONFIG -= debug
+TARGET = NetworkSmoke
+INCLUDEPATH += ../../src
+SOURCES += NetworkSmoke.cpp
+LIBS += -lbcrypt
+DEFINES += NOMINMAX
+DESTDIR = ../../build/update-tests
+OBJECTS_DIR = ../../build/update-tests/smoke-obj

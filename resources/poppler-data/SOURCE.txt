@@ -1,0 +1,4 @@
+Poppler encoding data 0.4.12
+Source: https://poppler.freedesktop.org/poppler-data-0.4.12.tar.gz
+SHA256: c835b640a40ce357e1b83666aabd95edffa24ddddd49b8daff63adb851cdab74
+Unmodified data and license files; see COPYING, COPYING.adobe, COPYING.gpl2.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ub="http://uniboard.mnemis.com/document" version="1.1" ub:version="4.8.0" viewBox="-421 -298 842 595" ub:nominal-size="842x595" ub:dark-background="false" ub:crossed-background="false" pageDpi="96">
+  <rect fill="white" x="-421" y="-298" width="842" height="595"/>
+  <image xlink:href="images/{11111111-1111-4111-8111-111111111111}.png" x="0" y="0" width="40" height="30" transform="matrix(1, 0, 0, 1, 20, 30)" ub:z-value="-999998.000000" ub:background="false" ub:uuid="11111111-1111-4111-8111-111111111111" ub:layer="-1000" ub:hidden-on-display="false"/>
+  <groups>
+    <group id="{22222222-2222-4222-8222-222222222222}" ub:locked="false" ub:hidden-on-display="false" ub:layer="-1000" ub:z-value="-999997.000000">
+      <element id="{11111111-1111-4111-8111-111111111111}"/>
+    </group>
+  </groups>
+</svg>

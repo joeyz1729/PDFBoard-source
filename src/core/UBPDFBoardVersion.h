@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-only
+#ifndef UBPDFBOARDVERSION_H
+#define UBPDFBOARDVERSION_H
+#define PDFBOARD_VERSION "1.0.1"
+#define PDFBOARD_VERSION_RC 1,0,1,0
+#define PDFBOARD_UPDATE_SEQUENCE 18
+#endif

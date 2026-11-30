@@ -1,0 +1,12 @@
+﻿PDFBoard 便携包
+
+1. 将整个 ZIP 完整解压到电脑或 U 盘的新文件夹。不要在压缩包内运行，也不要只复制 EXE。
+2. 正常双击 PDFBoard.exe。
+3. 如果提示 Qt platform plugin 无法加载，先双击 StartCompatible.cmd。它仅为这一次启动指定随包的插件路径，不修改系统环境变量。
+4. 若仍失败，双击 DiagnoseStartup.cmd。它会核对关键文件、测试本地窗口插件，并自动打开诊断日志；把日志发回开发者。
+5. Support\vc_redist.x64.exe 是微软签名的离线 VC++ 运行库安装程序。需要时可手动安装或修复，无需下载 Qt，不会自动安装。
+
+本包包含 Qt 插件、本地 VC++ DLL 和离线运行库安装程序。不包含 Qt SDK、Visual Studio 等开发软件。
+当前版本请在软件的“关于 PDFBoard”或“软件更新”中查看，变更内容见包内 CHANGELOG.md。
+文件校验清单用于发现漏解压、损坏或被移除的文件，不替代软件签名或杀毒检查。
+诊断日志默认位于 Windows 临时目录 PDFBoard-startup-diagnostic.txt。

@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "status": "candidate",
+  "candidateLabel": "1.0 中文字体试用版",
+  "publishedDate": null,
+  "downloadUrl": "https://pdfboard-updates-1342954620.cos.ap-chongqing.myqcloud.com/downloads/candidates/1.0.0/ef8882fa0654/PDFBoard-1.0-cjk-trial1.zip",
+  "bytes": 267203469,
+  "sha256": "4F508F076A102E6361098822060F9C98FB0FAAE91D62D52EDDBC17D277F269B1",
+  "sourceCommit": "ef8882fa0654c999ea55d4153a47e4b09e4d66d9",
+  "repositoryUrl": "https://github.com/joeyz1729/PDFBoard",
+  "previousReleaseUrl": "https://github.com/joeyz1729/PDFBoard/releases/tag/v0.1.0-preview.14",
+  "downloadAvailableDate": "2026-11-17",
+  "sourceUrl": "https://pdfboard-updates-1342954620.cos.ap-chongqing.myqcloud.com/downloads/candidates/1.0.0/ef8882fa0654/PDFBoard-cjk-source-ef8882f.zip",
+  "sourceSupplementUrl": "https://pdfboard-updates-1342954620.cos.ap-chongqing.myqcloud.com/sources/qt/20261023/BA80946DC676533E/PDFBoard-qt-source-evidence-20261023.zip",
+  "checksumsUrl": "https://pdfboard-updates-1342954620.cos.ap-chongqing.myqcloud.com/downloads/candidates/1.0.0/ef8882fa0654/SHA256SUMS.txt",
+  "packageRevision": "cjk-trial1"
+}

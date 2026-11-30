@@ -1,0 +1,10 @@
+QT = core gui widgets network
+CONFIG += console c++17 release
+CONFIG -= debug app_bundle
+TARGET = QtCompatProbe
+SOURCES += qt-main.cpp
+DESTDIR = $$OUT_PWD/product
+OBJECTS_DIR = $$OUT_PWD/objects
+MOC_DIR = $$OUT_PWD/moc
+RCC_DIR = $$OUT_PWD/rcc
+UI_DIR = $$OUT_PWD/ui

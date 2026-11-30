@@ -1,0 +1,11 @@
+QT = core
+CONFIG += console c++17 release
+CONFIG -= debug
+TARGET = StartupTests
+INCLUDEPATH += ../../src
+SOURCES += StartupTests.cpp
+LIBS += -lbcrypt
+DEFINES += NOMINMAX
+isEmpty(PDFBOARD_BUILD_ROOT): PDFBOARD_BUILD_ROOT = ../../build/update-tests
+DESTDIR = $$PDFBOARD_BUILD_ROOT
+OBJECTS_DIR = $$PDFBOARD_BUILD_ROOT/startup-obj

@@ -1,0 +1,127 @@
+// SPDX-License-Identifier: GPL-3.0-only
+#include "board/UBHoldShape.h"
+static void runHoldShapeIntegration(const std::function<void(const char*,bool)>& check)
+{
+    QVector<QPointF> line{{-100,0},{-50,2},{0,-1},{50,1},{100,0}};
+    check("hold recognizer fits rough line",UBHoldShape::recognize(line,1).elementCount()==2);
+    check("relaxed straight line tolerates hand wobble",UBHoldShape::recognize({{-100,0},{-50,15},{0,-12},{50,14},{100,0}},1).elementCount()==2);
+    auto arc=UBHoldShape::recognize({{-100,0},{-50,-60},{0,-80},{50,-60},{100,0}},1);
+    check("open curved ink becomes one quadratic arc",arc.elementCount()==4 && arc.pointAtPercent(.5).y()<-50);
+    const QPointF newEnd(160,90),fixedStart=arc.pointAtPercent(0);
+    auto movedArc=UBHoldShape::moveOpenEndpoint(arc,newEnd);
+    check("arc endpoint moves with fixed start",QLineF(movedArc.pointAtPercent(0),fixedStart).length()<1e-6 && QLineF(movedArc.pointAtPercent(1),newEnd).length()<1e-6 && movedArc.elementCount()==4);
+    auto movedLine=UBHoldShape::moveOpenEndpoint(UBHoldShape::recognize(line,1),newEnd);
+    check("line endpoint moves with fixed start",movedLine.elementCount()==2 && QLineF(movedLine.pointAtPercent(0),line.first()).length()<1e-6 && QLineF(movedLine.pointAtPercent(1),newEnd).length()<1e-6);
+    auto collapsed=UBHoldShape::moveOpenEndpoint(arc,fixedStart);
+    check("drag through start remains finite",std::isfinite(collapsed.boundingRect().width()) && collapsed.boundingRect().width()<1e-6);
+    auto reversed=UBHoldShape::moveOpenEndpoint(arc,QPointF(-200,0));
+    check("endpoint can cross behind fixed start",QLineF(reversed.pointAtPercent(1),QPointF(-200,0)).length()<1e-6 && reversed.elementCount()==4);
+    auto ellipse=[](qreal x,qreal y) { QVector<QPointF> p; for(int i=0;i<=80;++i) {const qreal a=i*2*3.141592653589793/80;p.append(QPointF(x*std::cos(a),y*std::sin(a)));} return p; };
+    auto round=UBHoldShape::recognize(ellipse(80,78),1).boundingRect();
+    check(QString("hold recognizer fits near circle (%1 x %2)").arg(round.width()).arg(round.height()).toUtf8().constData(),!round.isEmpty() && qAbs(round.width()-round.height())<.1);
+    auto almost=ellipse(100,80);almost.resize(71);
+    auto closedGap=UBHoldShape::recognize(almost,1);
+    check("ellipse with a larger closing gap still closes",!closedGap.isEmpty() && closedGap.pointAtPercent(0)==closedGap.pointAtPercent(1));
+    auto gapRect=UBHoldShape::recognize({{-100,-60},{100,-60},{100,60},{-100,60},{-100,10}},1);
+    check("rectangle with open final gap closes",gapRect.elementCount()==5 && gapRect.pointAtPercent(0)==gapRect.pointAtPercent(1));
+    auto flat=UBHoldShape::recognize(ellipse(120,35),1).boundingRect();
+    check("hold recognizer keeps flat ellipse",flat.width()>flat.height()*3);
+    QVector<QPointF> rectangle{{-100,-60},{100,-60},{100,60},{-100,60},{-100,-60}};
+    QTransform rotate;rotate.rotate(32);for(auto& p:rectangle)p=rotate.map(p);
+    QTransform rectangleFrame;auto upright=UBHoldShape::recognize(rectangle,1,&rectangleFrame);
+    bool aligned=upright.elementCount()==5 && rectangleFrame.isIdentity();
+    for(int i=1;i<upright.elementCount();++i) {auto a=upright.elementAt(i-1),b=upright.elementAt(i);aligned &= qAbs(a.x-b.x)<.001 || qAbs(a.y-b.y)<.001;}
+    check("tilted rectangle snaps to page axes",aligned);
+    QVector<QPointF> triangle{{-100,60},{-40,-15},{5,-82},{58,-10},{100,60},{0,64},{-100,60}};
+    auto triangular=UBHoldShape::recognize(triangle,1);
+    check("rough triangle becomes three straight closed edges",triangular.elementCount()==4 && triangular.pointAtPercent(0)==triangular.pointAtPercent(1));
+    check("right triangle recognized",UBHoldShape::recognize({{-90,-70},{-90,70},{110,70},{-90,-70}},1).elementCount()==4);
+    for(auto& p:triangle)p=rotate.map(p);
+    check("triangle keeps arbitrary orientation",UBHoldShape::recognize(triangle,1).elementCount()==4);
+    check("hold recognizer ignores dots",UBHoldShape::recognize({{0,0},{2,3}},1).isEmpty());
+    auto board=UBApplication::boardController;auto view=board->controlView();auto drawing=UBDrawingController::drawingController();
+    auto doc=UBPersistenceManager::persistenceManager()->createNewDocument();board->setActiveDocumentScene(doc);board->zoomRestore();
+    auto scene=board->activeScene();drawing->setStylusTool(UBStylusTool::Pen);
+    auto style=UBApplication::mainWindow->findChild<QComboBox*>("inkStyle");style->setCurrentIndex(0);
+    auto wait=[](int ms) {QEventLoop loop;QTimer::singleShot(ms,&loop,&QEventLoop::quit);loop.exec(QEventLoop::ExcludeUserInputEvents);};
+    auto mouse=[&](QEvent::Type type,QPointF pos) {const QPointF pixel=view->mapFromScene(pos);QMouseEvent event(type,pixel,QPointF(view->viewport()->mapToGlobal(pixel.toPoint())),type==QEvent::MouseMove?Qt::NoButton:Qt::LeftButton,type==QEvent::MouseButtonRelease?Qt::NoButton:Qt::LeftButton,Qt::NoModifier);QApplication::sendEvent(view->viewport(),&event);};
+    auto start=[&] {mouse(QEvent::MouseButtonPress,line.first());for(int i=1;i<line.size();++i)mouse(QEvent::MouseMove,line[i]);};
+    auto groups=[&] {QSet<QGraphicsItem*> items;for(auto item:scene->items())if(item->type()==UBGraphicsStrokesGroup::Type)items.insert(item);return items;};
+    // The preceding suite deliberately minimizes the native window. Restore the
+    // canvas focus before synthesizing a held gesture (sendEvent does not do it).
+    UBApplication::mainWindow->windowHandle()->requestActivate();
+    QApplication::setActiveWindow(UBApplication::mainWindow);
+    view->setFocus(Qt::OtherFocusReason);
+    wait(200);
+    check("hold fixture restores canvas focus after minimize",view->hasFocus());
+    view->configureClassroomTiming(2000,1000);
+    start();wait(700);check("hold does not trigger before one second",!view->classroomHoldRecognized());wait(450);
+    check("hold previews while mouse remains down",view->classroomHoldRecognized());
+    UBApplication::mainWindow->grab().save(UBSettings::userDataDirectory()+"/hold-shape-preview.png");
+    mouse(QEvent::MouseButtonRelease,line.last());const auto fitted=groups();
+    check("hold release commits single shape and separate replacement undo",fitted.size()==1 && UBApplication::undoStack->index()==2);
+    UBApplication::undoStack->undo();const auto raw=groups();
+    check("one undo restores original editable stroke",raw.size()==1 && raw!=fitted);
+    UBApplication::undoStack->redo();check("redo restores recognized shape",groups()==fitted);
+    UBApplication::undoStack->undo();UBApplication::undoStack->undo();
+    start();wait(1100);mouse(QEvent::MouseMove,QPointF(130,45));
+    check("moving after hold keeps recognized shape",view->classroomHoldRecognized());mouse(QEvent::MouseButtonRelease,QPointF(130,45));wait(1100);
+    check("release disarms recognition",!view->classroomHoldRecognized() && groups().size()==1 && UBApplication::undoStack->index()==2);
+    QRectF movedLineBounds;for(auto item:groups())movedLineBounds|=item->sceneBoundingRect();
+    check("mouse endpoint drag changes committed line",movedLineBounds.width()>220 && movedLineBounds.height()>40);
+
+    UBApplication::undoStack->undo();UBApplication::undoStack->undo();style->setCurrentIndex(1);start();wait(1100);check("dashed pen supports hold preview",view->classroomHoldRecognized());mouse(QEvent::MouseButtonRelease,line.last());
+    check("dashed hold commits one shape",groups().size()==1 && UBApplication::undoStack->index()==2);
+    UBApplication::undoStack->undo();check("dashed hold undo restores raw stroke",groups().size()==1);UBApplication::undoStack->undo();style->setCurrentIndex(0);
+    style->setCurrentIndex(1);
+    auto oval=ellipse(100,50);
+    mouse(QEvent::MouseButtonPress,oval.first());for(int i=1;i<oval.size();++i)mouse(QEvent::MouseMove,oval[i]);wait(1100);
+    check("closed ellipse recognizes before resizing",view->classroomHoldRecognized());
+    mouse(QEvent::MouseMove,oval.last()+QPointF(80,80));
+    check("ellipse remains recognized during resize",view->classroomHoldRecognized());
+    mouse(QEvent::MouseButtonRelease,oval.last()+QPointF(80,80));
+    const auto resized=groups();QRectF resizedBounds;for(auto item:resized)resizedBounds|=item->sceneBoundingRect();
+    check(QString("ellipse drag changes width and aspect ratio (%1 x %2)").arg(resizedBounds.width()).arg(resizedBounds.height()).toUtf8().constData(),resized.size()==1 && resizedBounds.width()>260 && qAbs(resizedBounds.width()/resizedBounds.height()-2)>.25);
+    check("ellipse resizing keeps recognized center fixed",QLineF(resizedBounds.center(),QPointF(0,0)).length()<2);
+    UBApplication::undoStack->undo();QRectF originalBounds;for(auto item:groups())originalBounds|=item->sceneBoundingRect();
+    check("resized shape undo restores original ink size",originalBounds.width()<220);UBApplication::undoStack->undo();
+    for (const auto& closedInk : {ellipse(80,80), QVector<QPointF>{{-100,-60},{100,-60},{100,60},{-100,60},{-100,-60}}}) {
+        mouse(QEvent::MouseButtonPress,closedInk.first());
+        for(int i=1;i<closedInk.size();++i) mouse(QEvent::MouseMove,closedInk[i]);
+        wait(1100);
+        const auto delta=closedInk.first().x()>0 ? QPointF(35,25) : QPointF(-35,-25);
+        mouse(QEvent::MouseMove,closedInk.last()+delta);mouse(QEvent::MouseButtonRelease,closedInk.last()+delta);
+        QRectF bounds;for(auto item:groups()) bounds|=item->sceneBoundingRect();
+        check(closedInk.size()>10 ? "circle resize stays centered" : "rectangle resize stays centered",groups().size()==1 && QLineF(bounds.center(),QPointF()).length()<2 && bounds.width()>200);
+        UBApplication::undoStack->undo();UBApplication::undoStack->undo();
+    }
+    style->setCurrentIndex(0);
+    QVector<QPointF> arcInk{{-100,0},{-50,-60},{0,-80},{50,-60},{100,0}};
+    mouse(QEvent::MouseButtonPress,arcInk.first());for(int i=1;i<arcInk.size();++i)mouse(QEvent::MouseMove,arcInk[i]);wait(1300);
+    check("arc holds before endpoint adjustment",view->classroomHoldRecognized());
+    mouse(QEvent::MouseMove,newEnd);mouse(QEvent::MouseButtonRelease,newEnd);
+    QRectF arcBounds;for(auto item:groups())arcBounds|=item->sceneBoundingRect();
+    check("arc endpoint drag commits changed geometry",groups().size()==1 && arcBounds.width()>250 && arcBounds.bottom()>85);
+    UBApplication::undoStack->undo();QRectF rawArcBounds;for(auto item:groups())rawArcBounds|=item->sceneBoundingRect();
+    check("arc drag undo restores raw ink",groups().size()==1 && rawArcBounds.width()<220 && rawArcBounds.bottom()<10);UBApplication::undoStack->undo();
+    QPointingDevice device("Hold test touchscreen",123457,QInputDevice::DeviceType::TouchScreen,QPointingDevice::PointerType::Finger,QInputDevice::Capability::Position,10,0);
+    using State=QEventPoint::State;
+    auto point=[&](int id,State state,QPointF pos){QPointF pixel=view->mapFromScene(pos);return QEventPoint(id,state,pixel,QPointF(view->viewport()->mapToGlobal(pixel.toPoint())));};
+    auto touch=[&](QEvent::Type type,const QList<QEventPoint>& points){QTouchEvent event(type,&device,Qt::NoModifier,points);QApplication::sendEvent(view->viewport(),&event);};
+    auto touchStart=[&]{touch(QEvent::TouchBegin,{point(1,State::Pressed,line.first())});for(int i=1;i<line.size();++i)touch(QEvent::TouchUpdate,{point(1,State::Updated,line[i])});};
+    touchStart();wait(1100);check("single finger hold previews shape",view->classroomHoldRecognized());
+    const int history=UBApplication::undoStack->count();
+    touch(QEvent::TouchUpdate,{point(1,State::Stationary,line.last()),point(2,State::Pressed,line.last()+QPointF(80,0))});touch(QEvent::TouchCancel,{});
+    check("second finger cancels recognized preview and preserves redo",!view->classroomHoldRecognized() && groups().isEmpty() && UBApplication::undoStack->index()==0 && UBApplication::undoStack->count()==history);
+    touchStart();wait(1100);touch(QEvent::TouchEnd,{point(1,State::Released,line.last())});check("single finger release commits recognized shape",groups().size()==1 && UBApplication::undoStack->index()==2);
+    QVector<QPointF> pixelsTriangle;for(auto p:triangle)pixelsTriangle.append(view->mapToScene(view->mapFromScene(p)));
+    check("triangle survives screen coordinate rounding",UBHoldShape::recognize(pixelsTriangle,view->transform().m11()).elementCount()==4);
+    const int beforeTriangle=groups().size();
+    mouse(QEvent::MouseButtonPress,triangle.first());for(int i=1;i<triangle.size();++i)mouse(QEvent::MouseMove,triangle[i]);wait(1300);
+    check("triangle long hold previews",view->classroomHoldRecognized());
+    mouse(QEvent::MouseMove,triangle.last()+QPointF(35,20));mouse(QEvent::MouseButtonRelease,triangle.last()+QPointF(35,20));
+    check("triangle drag commits single editable shape",groups().size()==beforeTriangle+1);
+    UBApplication::undoStack->undo();check("triangle undo restores original stroke",groups().size()==beforeTriangle+1);UBApplication::undoStack->redo();
+    board->persistCurrentScene(false,true);UBPersistenceManager::persistenceManager()->waitForPendingSaves();
+    UBExportFullPDF pdf;check("recognized shape exports to PDF",pdf.persistsDocument(doc,UBSettings::userDataDirectory()+"/hold-shapes.pdf"));
+}

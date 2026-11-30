@@ -1,0 +1,11 @@
+{
+  "SchemaVersion": 1,
+  "CompleteLicenseAudit": false,
+  "PublicReleaseApproved": false,
+  "NoticeMaterials": "Collected with explicit reference-only catalogs",
+  "Pending": [
+    "Confirm original Qt 6.9.1 runtime build configuration, patches and matching third-party source set with the runtime distributor",
+    "Confirm exact version and build provenance of standalone double-conversion.dll",
+    "Finalize recipient-accessible source delivery with the authorized public release"
+  ]
+}
