@@ -1,0 +1,62 @@
+name: Build PDFBoard for Windows
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Check out PDFBoard
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Install Qt 6.9.1 for MSVC x64
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -m venv aqt-env
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\aqt-env\Scripts\python.exe -m pip install --disable-pip-version-check aqtinstall==3.3.0
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\aqt-env\Scripts\python.exe -m aqt install-qt windows desktop 6.9.1 win64_msvc2022_64 -O qt -m qt5compat qtmultimedia qtwebengine qtwebchannel qtpositioning qtshadertools qtserialport qtimageformats
+
+      - name: Get pinned OpenBoard dependencies
+        working-directory: ${{ runner.temp }}
+        run: |
+          git init thirdparty
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git -C thirdparty fetch --no-tags --depth=1 https://github.com/OpenBoard-org/OpenBoard-ThirdParty.git 85a0ce6cc7660ea5b439d936c8fe8667580cbbb2
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git -C thirdparty checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ((git -C thirdparty rev-parse HEAD) -ne '85a0ce6cc7660ea5b439d936c8fe8667580cbbb2') { throw 'Dependency commit mismatch' }
+
+      - name: Compile the application, updater and diagnostic tool
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $vs = & $vswhere -latest -version '[17.0,18.0)' -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (!$vs) { throw 'Visual Studio 2022 C++ tools unavailable' }
+          $profile = Join-Path $env:RUNNER_TEMP 'ci-build.json'
+          @{
+            SchemaVersion = 1
+            Name = 'ci-qt691-msvc2022'
+            QtVersion = '6.9.1'
+            QtRoot = "$env:RUNNER_TEMP\qt\6.9.1\msvc2022_64"
+            VcVars = "$vs\VC\Auxiliary\Build\vcvars64.bat"
+            ThirdPartyRoot = "$env:RUNNER_TEMP\thirdparty"
+            OutputRoot = "$env:RUNNER_TEMP\pdfboard-build"
+            CompatibilityTarget = 'Windows x64 CI with official Qt SDK'
+          } | ConvertTo-Json | Set-Content $profile -Encoding utf8NoBOM
+          ./scripts/build-with-profile.ps1 -Profile $profile -Target Product -CompileOnly
+
+      - name: Check the new executables and start PDFBoard
+        run: ./scripts/check-ci-product.ps1 -OutputRoot "$env:RUNNER_TEMP\pdfboard-build" -TestRoot "$env:RUNNER_TEMP\startup-check"

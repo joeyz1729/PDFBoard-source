@@ -1,10 +1,11 @@
 param(
     [Parameter(Mandatory=$true)][string]$Profile,
-    [ValidateSet('All','Product','Tests','UpdateTests')][string]$Target='All'
+    [ValidateSet('All','Product','Tests','UpdateTests')][string]$Target='All',
+    [switch]$CompileOnly
 )
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'build-profile.ps1')
-$cfg=Read-PDFBoardBuildProfile $Profile
+$cfg=Read-PDFBoardBuildProfile $Profile -CompileOnly:$CompileOnly
 $sourceRoot=Split-Path $PSScriptRoot -Parent
 function Get-SourceIdentity {
     $commit=(& git -C $sourceRoot rev-parse HEAD).Trim()
