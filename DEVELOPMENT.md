@@ -8,6 +8,14 @@ Windows 10 兼容配置使用独立 SDK、第三方树与输出目录，具体�
 
 运行库许可清点使用 `scripts/audit-runtime-materials.ps1`；原文采集使用标准库脚本 `scripts/collect-runtime-license-texts.py`。Qt SDK参考目录使用 `scripts/build-qt-notice-catalog.py`，不得作为实际二进制SBOM；采集工具仅写入新资料目录，stage将资料加入新包；命令、结果与未完成项见 [许可核对记录](docs/RUNTIME-LICENSE-AUDIT.md)。
 
+## GitHub 免费 Windows 自动编译
+
+[编译记录](https://github.com/joeyz1729/PDFBoard-source/actions/workflows/windows-build.yml) 对应每次 main 分支推送，也可在 Actions 页面手动运行。使用公开仓库的标准 Windows Server 2022 机器、MSVC 2022、官方 Qt 6.9.1 x64 SDK 和固定提交的 OpenBoard-ThirdParty。每次从源码生成主程序、更新器和诊断工具。
+
+启动检查先校验官网 1.0.1 完整包的 SHA256，再将临时目录中这三个程序换成本次编译结果并逐个核对哈希。只有新主程序完成初始化、返回本次专属启动确认值，任务才通过。运行摘要列出三个程序的 SHA256。
+
+这个工作流用于验证源码构建，不发布安装包。只读权限、无签名密钥，不写网站或更新通道。运行结束后临时产物随机器释放。旧版 Windows 的正式兼容配置及测试见下方开发指南；此云端运行本身不能证明在 Windows 10 1607 上正常运行。
+
 ## 1. 新电脑准备
 
 建议使用以下结构；工作区可以不在 D 盘，但保持同级关系：
